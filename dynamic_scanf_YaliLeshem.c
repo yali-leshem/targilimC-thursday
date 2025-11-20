@@ -73,7 +73,8 @@ char* dyn_scanf(void) {
     }
 
     if (len > INT_MAX - 1 || len < 0) { // Ensure len value is valid - exit program if not
-        if (buffer) free(buffer);
+        if (buffer)
+            free(buffer);
         return NULL;
     }
     
@@ -99,4 +100,5 @@ int main(void) {
         printf_s("Failed to read the string user entered \n");
     }
     return 0;
+
 }
